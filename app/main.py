@@ -285,7 +285,7 @@ def compare(obs,spec):
 def home(): return (WEB/"index.html").read_text()
 @app.get("/static/{name}")
 def static_file(name:str):
-    if name not in {"style.css","app.js"}: raise HTTPException(404)
+    if name not in {"style.css","app.js","portfolio.css","portfolio.js"}: raise HTTPException(404)
     return FileResponse(WEB/name)
 @app.get("/health")
 def health(): return {"status":"ok","service":"lotwise","version":"0.1.0"}
