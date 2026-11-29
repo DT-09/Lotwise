@@ -61,6 +61,17 @@ The Compose configuration persists local data in a named volume. It is a startin
 
     pytest -q
 
+## Portfolio operations
+
+The authenticated workspace includes a supplier portfolio command center:
+- Account-wide incoming-lot totals and unresolved review/hold counts.
+- Lots missing source documents.
+- Human dispositions and analysis activity over the last 30 days.
+- Supplier workload ranked by unresolved lots.
+- An oldest-first queue of new and unresolved lots.
+
+The dashboard derives these figures from the account's existing lot and audit records. It does not infer supplier quality scores, certify compliance or make release decisions. It is a workflow-visibility feature, not proof of customer ROI.
+
 ## Product and commercial documentation
 
 - [Product specification](docs/PRODUCT.md)
